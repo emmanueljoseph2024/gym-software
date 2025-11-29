@@ -271,8 +271,7 @@ body {
   position: absolute;
   left: 10px;
   bottom: 20px;
-  width: 50%;
-  min-width: 400px;
+text-wrap:wrap;
   color: #ffffff;
   background-color: #000000;
 }
@@ -291,13 +290,13 @@ body {
 
 @media (max-width: 900px) {
   .reconnect h1 {
-    font-size: 1.5rem;
+    font-size:19px;
   }
 }
 
 @media (max-width: 600px) {
   .reconnect h1 {
-    font-size: 1.2rem;
+    font-size: 16px;
   }
 }
 
